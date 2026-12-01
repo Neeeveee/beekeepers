@@ -1123,59 +1123,67 @@
     {
       "time": "2026-11-30",
       "value": 0.618
+    },
+    {
+      "time": "2026-12-01",
+      "value": 0.754
     }
   ],
   "current_top": [
     {
-      "contribution_value": 0.758,
-      "nectar_supply_index": 0.806,
+      "contribution_value": 0.735,
+      "nectar_supply_index": 0.781,
       "plant_name": "枇杷"
     },
     {
-      "contribution_value": 0.338,
-      "nectar_supply_index": 0.658,
+      "contribution_value": 0.327,
+      "nectar_supply_index": 0.637,
       "plant_name": "柃木"
     }
   ],
   "forecast": [
-    {
-      "time": "2026-11-30",
-      "value": 0.618
-    },
     {
       "time": "2026-12-01",
       "value": 0.754
     },
     {
       "time": "2026-12-02",
-      "value": 0.69
+      "value": 0.714
     },
     {
       "time": "2026-12-03",
-      "value": 0.694
+      "value": 0.73
     },
     {
       "time": "2026-12-04",
-      "value": 0.708
+      "value": 0.69
     },
     {
       "time": "2026-12-05",
-      "value": 0.665
+      "value": 0.696
     },
     {
       "time": "2026-12-06",
-      "value": 0.613
+      "value": 0.58
+    },
+    {
+      "time": "2026-12-07",
+      "value": 0.499
+    },
+    {
+      "time": "2026-12-08",
+      "value": 0.492
     }
   ],
   "future_top": [
     {
-      "contribution_value": 0.617,
-      "nectar_supply_index": 0.656,
+      "contribution_value": 0.495,
+      "nectar_supply_index": 0.526,
       "plant_name": "枇杷"
     },
     {
-      "contribution_value": 0.274,
-      "nectar_supply_index": 0.535,
+      "contribution_value": 0.22,
+      "nectar_supply_index": 0.429,
       "plant_name": "柃木"
     }
   ]
