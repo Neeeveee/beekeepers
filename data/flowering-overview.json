@@ -1155,59 +1155,63 @@
     {
       "time": "2026-12-08",
       "value": 0.545
+    },
+    {
+      "time": "2026-12-09",
+      "value": 0.57
     }
   ],
   "current_top": [
     {
-      "contribution_value": 0.65,
-      "flowering_index": 0.65,
-      "plant_name": "柃木"
+      "contribution_value": 0.903,
+      "flowering_index": 0.828,
+      "plant_name": "枇杷"
     },
     {
-      "contribution_value": 0.541,
-      "flowering_index": 0.496,
-      "plant_name": "枇杷"
+      "contribution_value": 0.76,
+      "flowering_index": 0.76,
+      "plant_name": "柃木"
     }
   ],
   "forecast": [
-    {
-      "time": "2026-12-08",
-      "value": 0.545
-    },
     {
       "time": "2026-12-09",
       "value": 0.57
     },
     {
       "time": "2026-12-10",
-      "value": 0.785
+      "value": 0.795
     },
     {
       "time": "2026-12-11",
-      "value": 0.712
-    },
-    {
-      "time": "2026-12-12",
-      "value": 0.764
-    },
-    {
-      "time": "2026-12-13",
       "value": 0.652
     },
     {
+      "time": "2026-12-12",
+      "value": 0.807
+    },
+    {
+      "time": "2026-12-13",
+      "value": 0.778
+    },
+    {
       "time": "2026-12-14",
-      "value": 0.785
+      "value": 0.817
+    },
+    {
+      "time": "2026-12-15",
+      "value": 0.764
     }
   ],
   "future_top": [
     {
-      "contribution_value": 0.892,
-      "flowering_index": 0.818,
+      "contribution_value": 0.868,
+      "flowering_index": 0.796,
       "plant_name": "枇杷"
     },
     {
-      "contribution_value": 0.75,
-      "flowering_index": 0.75,
+      "contribution_value": 0.73,
+      "flowering_index": 0.73,
       "plant_name": "柃木"
     }
   ]
