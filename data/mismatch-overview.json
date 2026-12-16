@@ -384,15 +384,15 @@
   "forecast": [
     {
       "time": "2026-12-16",
-      "value": 0.499
+      "value": 0.624
     },
     {
       "time": "2026-12-17",
-      "value": 0.672
+      "value": 0.354
     },
     {
       "time": "2026-12-18",
-      "value": 0.506
+      "value": 0.525
     },
     {
       "time": "2026-12-19",
@@ -400,7 +400,7 @@
     },
     {
       "time": "2026-12-20",
-      "value": 0.731
+      "value": 0.755
     },
     {
       "time": "2026-12-21",
@@ -413,12 +413,12 @@
   ],
   "forecast_info": [
     {
-      "mismatch_level": "中度错配",
+      "mismatch_level": "显著错配",
       "mismatch_type": "resource_ahead",
       "time": "2026-12-16"
     },
     {
-      "mismatch_level": "显著错配",
+      "mismatch_level": "中度错配",
       "mismatch_type": "resource_ahead",
       "time": "2026-12-17"
     },
