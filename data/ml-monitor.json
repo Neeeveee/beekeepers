@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20 06:00:01",
+  "generated_at": "2026-12-21 07:01:34",
   "model": {
     "target_layer": "第3层",
     "target_name": "蜜蜂行为模型",
     "ml_role": "残差修正",
     "model_type": "residual_ridge_pure_python",
-    "trained_at": "2026-12-20 06:00:01",
+    "trained_at": "2026-12-21 07:01:34",
     "sample_count": 710,
     "safeguards": {
       "full_confidence_sample_count": 72,
@@ -15,7 +15,7 @@
     }
   },
   "metrics": {
-    "trained_at": "2026-12-20 06:00:01",
+    "trained_at": "2026-12-21 07:01:34",
     "sample_count": 710,
     "timestamps": [
       "2026-03-10 14:00:00",
@@ -10691,284 +10691,9 @@
     }
   },
   "future": {
-    "generated_at": "2026-12-20 06:00:01",
+    "generated_at": "2026-12-21 07:01:34",
     "source_model": "residual_ridge_pure_python",
     "items": [
-      {
-        "time": "2026-12-20 07:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 08:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 09:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 10:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 11:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 12:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 13:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 14:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 15:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 16:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 17:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 18:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 19:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 20:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 21:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 22:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-20 23:00:00",
-        "date": "2026-12-20",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-21 00:00:00",
-        "date": "2026-12-21",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-21 01:00:00",
-        "date": "2026-12-21",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-21 02:00:00",
-        "date": "2026-12-21",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-21 03:00:00",
-        "date": "2026-12-21",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-21 04:00:00",
-        "date": "2026-12-21",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-21 05:00:00",
-        "date": "2026-12-21",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-21 06:00:00",
-        "date": "2026-12-21",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
-      {
-        "time": "2026-12-21 07:00:00",
-        "date": "2026-12-21",
-        "rule_expected_activity": 0.0,
-        "ml_raw_residual_adjustment": 0.0,
-        "ml_guarded_residual_adjustment": 0.0,
-        "ml_residual_adjustment": 0.0,
-        "ml_adjusted_activity": 0.0,
-        "ml_confidence_scale": 1.0,
-        "ml_adjustment_cap": 0.1
-      },
       {
         "time": "2026-12-21 08:00:00",
         "date": "2026-12-21",
@@ -11034,14 +10759,278 @@
         "ml_adjusted_activity": 0.0,
         "ml_confidence_scale": 1.0,
         "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-21 16:00:00",
+        "date": "2026-12-21",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-21 17:00:00",
+        "date": "2026-12-21",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-21 18:00:00",
+        "date": "2026-12-21",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-21 19:00:00",
+        "date": "2026-12-21",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-21 20:00:00",
+        "date": "2026-12-21",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-21 21:00:00",
+        "date": "2026-12-21",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-21 22:00:00",
+        "date": "2026-12-21",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-21 23:00:00",
+        "date": "2026-12-21",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 00:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 01:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 02:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 03:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 04:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 05:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 06:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 07:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 08:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 09:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 10:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 11:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 12:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 13:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.0,
+        "ml_raw_residual_adjustment": 0.0,
+        "ml_guarded_residual_adjustment": 0.0,
+        "ml_residual_adjustment": 0.0,
+        "ml_adjusted_activity": 0.0,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 14:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.5704,
+        "ml_raw_residual_adjustment": 0.3874,
+        "ml_guarded_residual_adjustment": 0.1,
+        "ml_residual_adjustment": 0.1,
+        "ml_adjusted_activity": 0.6704,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
+      },
+      {
+        "time": "2026-12-22 15:00:00",
+        "date": "2026-12-22",
+        "rule_expected_activity": 0.4442,
+        "ml_raw_residual_adjustment": 0.3812,
+        "ml_guarded_residual_adjustment": 0.1,
+        "ml_residual_adjustment": 0.1,
+        "ml_adjusted_activity": 0.5442,
+        "ml_confidence_scale": 1.0,
+        "ml_adjustment_cap": 0.1
       }
     ]
   },
   "alerts": [
     {
-      "level": "ok",
-      "title": "当前状态稳定",
-      "message": "ML 修正链路已运行，当前未发现明显异常，但仍建议持续观察样本量和误差变化。"
+      "level": "warning",
+      "title": "未来修正触及保护上限",
+      "message": "未来预测中的修正量已经触及当前保护上限 0.1，说明模型原始修正意图偏大，建议人工复核规则模型与样本质量。"
     }
   ]
 }
