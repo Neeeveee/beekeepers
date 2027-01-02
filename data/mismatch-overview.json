@@ -383,20 +383,16 @@
   ],
   "forecast": [
     {
-      "time": "2027-01-01",
-      "value": 0.743
-    },
-    {
       "time": "2027-01-02",
-      "value": 0.066
+      "value": 0.204
     },
     {
       "time": "2027-01-03",
-      "value": 0.607
+      "value": 0.243
     },
     {
       "time": "2027-01-04",
-      "value": 0.607
+      "value": 0.746
     },
     {
       "time": "2027-01-05",
@@ -409,21 +405,20 @@
     {
       "time": "2027-01-07",
       "value": 0.506
+    },
+    {
+      "time": "2027-01-08",
+      "value": 0.515
     }
   ],
   "forecast_info": [
     {
-      "mismatch_level": "显著错配",
-      "mismatch_type": "resource_ahead",
-      "time": "2027-01-01"
-    },
-    {
-      "mismatch_level": "基本匹配",
+      "mismatch_level": "轻度错配",
       "mismatch_type": "resource_ahead",
       "time": "2027-01-02"
     },
     {
-      "mismatch_level": "显著错配",
+      "mismatch_level": "轻度错配",
       "mismatch_type": "resource_ahead",
       "time": "2027-01-03"
     },
@@ -446,6 +441,11 @@
       "mismatch_level": "显著错配",
       "mismatch_type": "resource_ahead",
       "time": "2027-01-07"
+    },
+    {
+      "mismatch_level": "显著错配",
+      "mismatch_type": "resource_ahead",
+      "time": "2027-01-08"
     }
   ],
   "history_info": [
